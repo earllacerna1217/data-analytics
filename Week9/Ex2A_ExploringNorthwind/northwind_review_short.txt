@@ -1,0 +1,1568 @@
+Northwind Review - Exercise 2.A
+Earl Lacerna
+
+Examples are just possible values, not actual results from my queries.
+
+
+Categories
+----------
+CategoryID
+1. What does a value in this column represent? What values might you see here?
+ID of a category, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect products to categories.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct categories.
+
+CategoryName
+1. What does a value in this column represent? What values might you see here?
+Name of the category, like Beverages.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing categories.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Category.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by category.
+
+Description
+1. What does a value in this column represent? What values might you see here?
+Description of what the category contains, like drinks.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for the report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Picture
+1. What does a value in this column represent? What values might you see here?
+Image of the category, stored as binary data.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, we don't need pictures for this analysis.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Binary in Power Query; remove before loading.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+
+Customers
+---------
+CustomerID
+1. What does a value in this column represent? What values might you see here?
+ID of a customer, like ALFKI.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect customers to orders.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text (ID).
+8. Can you think of any calculations where this column data might be used?
+Count distinct customers.
+
+CompanyName
+1. What does a value in this column represent? What values might you see here?
+Name of a customer company, like Alfreds Futterkiste.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify the customer in reports.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by customer.
+
+ContactName
+1. What does a value in this column represent? What values might you see here?
+Name of the person to contact, like Maria Anders.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful if we want to identify the contact.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer Contact.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count customers by contact.
+
+ContactTitle
+1. What does a value in this column represent? What values might you see here?
+Job title of the contact, like Sales Manager.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, can group customers by contact title.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer Contact Title.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count customers by title.
+
+Address
+1. What does a value in this column represent? What values might you see here?
+Street address of the customer, like 12 Main St.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, city and country are enough for this report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+City
+1. What does a value in this column represent? What values might you see here?
+City of the customer, like Berlin.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing locations.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer City.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by city.
+
+Region
+1. What does a value in this column represent? What values might you see here?
+State or province of the customer, like CA or blank.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, can compare customers by region.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer Region.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by region.
+
+PostalCode
+1. What does a value in this column represent? What values might you see here?
+Postal code, like 01234 or SW1A 1AA.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for grouping locations.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer Postal Code.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count customers by postal code.
+
+Country
+1. What does a value in this column represent? What values might you see here?
+Country of the customer, like Germany.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, can compare sales across countries.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Customer Country.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by country.
+
+Phone
+1. What does a value in this column represent? What values might you see here?
+Phone number of the customer, like 555-0100.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed to analyze sales.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Fax
+1. What does a value in this column represent? What values might you see here?
+Fax number of the customer, like 555-0101 or blank.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for the report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+
+Employees
+---------
+EmployeeID
+1. What does a value in this column represent? What values might you see here?
+ID of an employee, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect employees to orders.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct employees.
+
+LastName
+1. What does a value in this column represent? What values might you see here?
+Last name of an employee, like Smith.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify employees.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Last Name.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Combine with first name.
+
+FirstName
+1. What does a value in this column represent? What values might you see here?
+First name of an employee, like John.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify employees.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee First Name.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Combine with last name.
+
+Title
+1. What does a value in this column represent? What values might you see here?
+Job title, like Sales Representative.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, can group employees by their role.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Title.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count employees by title.
+
+TitleOfCourtesy
+1. What does a value in this column represent? What values might you see here?
+Title before a name, like Mr. or Ms..
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for displaying the employee's full description.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Title Of Courtesy.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Combine with employee name and title.
+
+BirthDate
+1. What does a value in this column represent? What values might you see here?
+Employee's birthday, like 05/10/1980.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, we can use it to find their age.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Birth Date.
+7. What might be the data type and format for this column in a Power BI Model?
+Date (short date).
+8. Can you think of any calculations where this column data might be used?
+Calculate age as of a chosen date.
+
+HireDate
+1. What does a value in this column represent? What values might you see here?
+Date an employee was hired, like 01/15/2020.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps us see how long they've worked.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Hire Date.
+7. What might be the data type and format for this column in a Power BI Model?
+Date (short date).
+8. Can you think of any calculations where this column data might be used?
+Calculate years of employment.
+
+Address
+1. What does a value in this column represent? What values might you see here?
+Employee's street address, like 12 Main St.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, we don't need the exact address.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+City
+1. What does a value in this column represent? What values might you see here?
+City where the employee lives, like Seattle.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for grouping employees by location.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee City.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count employees by city.
+
+Region
+1. What does a value in this column represent? What values might you see here?
+State or province, like WA.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps compare employees by region.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Region.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count employees by region.
+
+PostalCode
+1. What does a value in this column represent? What values might you see here?
+Employee's postal code, like 98101.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for geographic grouping.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Postal Code.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count employees by postal code.
+
+Country
+1. What does a value in this column represent? What values might you see here?
+Employee's country, like USA.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, can compare employees by country.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Employee Country.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count employees by country.
+
+HomePhone
+1. What does a value in this column represent? What values might you see here?
+Employee's home phone number, like 555-0100.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for the report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Extension
+1. What does a value in this column represent? What values might you see here?
+Employee's phone extension, like 123.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not useful for this analysis.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Photo
+1. What does a value in this column represent? What values might you see here?
+Employee's picture, stored as binary data.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, we don't need pictures for this report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Binary in Power Query; remove before loading.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Notes
+1. What does a value in this column represent? What values might you see here?
+Extra information about an employee, like their work background.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, long text isn't needed for this analysis.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+ReportsTo
+1. What does a value in this column represent? What values might you see here?
+ID of the employee's manager, like 2 or blank.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Employees.EmployeeID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify who reports to whom.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+EmployeeReportsToEmployeeId.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count employees per manager.
+
+PhotoPath
+1. What does a value in this column represent? What values might you see here?
+Location of the employee's photo, like a file path or URL.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for the report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Salary
+1. What does a value in this column represent? What values might you see here?
+How much an employee gets paid, like 50000.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing pay.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Fixed decimal, currency.
+8. Can you think of any calculations where this column data might be used?
+Total or average salary (same pay period and currency).
+
+
+Employeeterritories
+-------------------
+EmployeeID
+1. What does a value in this column represent? What values might you see here?
+ID of the employee assigned to a territory, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Employees.EmployeeID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect the assignment to employees.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct employees per territory.
+
+TerritoryID
+1. What does a value in this column represent? What values might you see here?
+Code of the assigned territory, like 01581.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Territories.TerritoryID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect the assignment to territories.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text (ID).
+8. Can you think of any calculations where this column data might be used?
+Count distinct territories per employee.
+
+
+Order Details
+-------------
+OrderID
+1. What does a value in this column represent? What values might you see here?
+ID of the order, like 10248.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Orders.OrderID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect sales to orders.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct orders.
+
+ProductID
+1. What does a value in this column represent? What values might you see here?
+ID of the product sold, like 11.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Products.ProductID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect sales to products.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct products sold.
+
+UnitPrice
+1. What does a value in this column represent? What values might you see here?
+Price of one unit at the time of sale, like 14.00.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to calculate sales.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Unit Price.
+7. What might be the data type and format for this column in a Power BI Model?
+Fixed decimal, currency.
+8. Can you think of any calculations where this column data might be used?
+Unit Price * Sales Quantity.
+
+Quantity
+1. What does a value in this column represent? What values might you see here?
+Number of units sold, like 12.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to find how much we sold.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Sales Quantity.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number.
+8. Can you think of any calculations where this column data might be used?
+SUM of Sales Quantity.
+
+Discount
+1. What does a value in this column represent? What values might you see here?
+Discount given, like 0.10 for 10%.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to calculate sales after discount.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Sales Discount Percent.
+7. What might be the data type and format for this column in a Power BI Model?
+Decimal, percentage.
+8. Can you think of any calculations where this column data might be used?
+Quantity * Unit Price * Discount; net sales = Quantity * Unit Price * (1 - Discount).
+
+
+Orders
+------
+OrderID
+1. What does a value in this column represent? What values might you see here?
+ID of an order, like 10248.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect orders to sales details.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct orders.
+
+CustomerID
+1. What does a value in this column represent? What values might you see here?
+ID of the customer who ordered, like ALFKI.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Customers.CustomerID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps connect orders to customers.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text (ID).
+8. Can you think of any calculations where this column data might be used?
+Count orders by customer.
+
+EmployeeID
+1. What does a value in this column represent? What values might you see here?
+ID of the employee who handled the order, like 5.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Employees.EmployeeID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps connect orders to employees.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count orders by employee.
+
+OrderDate
+1. What does a value in this column represent? What values might you see here?
+Date the order was placed, like 07/04/2024.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for looking at sales over time.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Date.
+7. What might be the data type and format for this column in a Power BI Model?
+Date (short date).
+8. Can you think of any calculations where this column data might be used?
+Total sales by month or year.
+
+RequiredDate
+1. What does a value in this column represent? What values might you see here?
+Date the order is needed, like 07/18/2024.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps check if orders are shipped on time.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Required Date.
+7. What might be the data type and format for this column in a Power BI Model?
+Date (short date).
+8. Can you think of any calculations where this column data might be used?
+Count shipments after the required date.
+
+ShippedDate
+1. What does a value in this column represent? What values might you see here?
+Date the order was shipped, like 07/10/2024 or blank.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps measure shipping time.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Shipped Date.
+7. What might be the data type and format for this column in a Power BI Model?
+Date (short date).
+8. Can you think of any calculations where this column data might be used?
+Shipped Date - Order Date.
+
+ShipVia
+1. What does a value in this column represent? What values might you see here?
+ID of the shipping company, like 3.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Shippers.ShipperID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps connect orders to shippers.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+ShipperID.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count orders by shipper.
+
+Freight
+1. What does a value in this column represent? What values might you see here?
+Shipping cost for an order, like 32.38.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing shipping costs.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Freight Amount.
+7. What might be the data type and format for this column in a Power BI Model?
+Fixed decimal, currency.
+8. Can you think of any calculations where this column data might be used?
+Total or average freight per order.
+
+ShipName
+1. What does a value in this column represent? What values might you see here?
+Name of the person or company receiving the order, like a customer company.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify the recipient.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Ship Name.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count orders by recipient.
+
+ShipAddress
+1. What does a value in this column represent? What values might you see here?
+Street address where the order is sent, like 12 Main St.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, city and country are enough for analysis.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+ShipCity
+1. What does a value in this column represent? What values might you see here?
+City the order is sent to, like Berlin.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing locations.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Ship City.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count orders by shipping city.
+
+ShipRegion
+1. What does a value in this column represent? What values might you see here?
+State or province the order is sent to, like CA.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing regions.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Ship Region.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count orders by shipping region.
+
+ShipPostalCode
+1. What does a value in this column represent? What values might you see here?
+Postal code of the shipping address, like 01234.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for grouping shipments.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Ship Postal Code.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count orders by postal code.
+
+ShipCountry
+1. What does a value in this column represent? What values might you see here?
+Country the order is sent to, like Germany.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps compare international orders.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Order Ship Country.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by shipping country.
+
+
+Products
+--------
+ProductID
+1. What does a value in this column represent? What values might you see here?
+ID of a product, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect products to sales.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct products.
+
+ProductName
+1. What does a value in this column represent? What values might you see here?
+Name of a product, like Chai.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify the products we sell.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Product.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total sales by product.
+
+SupplierID
+1. What does a value in this column represent? What values might you see here?
+ID of the supplier, like 1.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Suppliers.SupplierID (need to confirm in Workbench).
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect products to suppliers.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count products per supplier.
+
+CategoryID
+1. What does a value in this column represent? What values might you see here?
+ID of the category a product belongs to, like 1.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Categories.CategoryID.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps group products into categories.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Total sales by category.
+
+QuantityPerUnit
+1. What does a value in this column represent? What values might you see here?
+How the product is packaged, like 10 boxes x 20 bags.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps describe products.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+No direct calculation because it's text.
+
+UnitPrice
+1. What does a value in this column represent? What values might you see here?
+Current price of one unit, like 18.00.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for comparing prices and inventory.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Product Current Unit Price.
+7. What might be the data type and format for this column in a Power BI Model?
+Fixed decimal, currency.
+8. Can you think of any calculations where this column data might be used?
+Average price or current price * stock.
+
+UnitsInStock
+1. What does a value in this column represent? What values might you see here?
+Number of units currently in stock, like 39.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps track inventory.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Product Units In Stock.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number.
+8. Can you think of any calculations where this column data might be used?
+SUM of units in stock.
+
+UnitsOnOrder
+1. What does a value in this column represent? What values might you see here?
+Number of units ordered for replenishment, like 20.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps track incoming inventory.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Product Units On Order.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number.
+8. Can you think of any calculations where this column data might be used?
+SUM of units on order.
+
+ReorderLevel
+1. What does a value in this column represent? What values might you see here?
+Stock level when we should reorder, like 10.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify products with low stock.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Product Reorder Level.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number.
+8. Can you think of any calculations where this column data might be used?
+Check if stock is at or below reorder level.
+
+Discontinued
+1. What does a value in this column represent? What values might you see here?
+Whether a product is discontinued, like 0 or 1.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps filter active and discontinued products.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Product Discontinued.
+7. What might be the data type and format for this column in a Power BI Model?
+True/False.
+8. Can you think of any calculations where this column data might be used?
+Count discontinued products.
+
+
+Region
+------
+RegionID
+1. What does a value in this column represent? What values might you see here?
+ID of a sales region, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect regions to territories.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct regions.
+
+RegionDescription
+1. What does a value in this column represent? What values might you see here?
+Name of the sales region, like Eastern.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps group territories by region.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Region.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count territories by region.
+
+
+Shippers
+--------
+ShipperID
+1. What does a value in this column represent? What values might you see here?
+ID of a shipping company, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect shippers to orders.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct shippers.
+
+CompanyName
+1. What does a value in this column represent? What values might you see here?
+Name of the shipping company, like Speedy Express.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps compare shipping companies.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Total freight by shipper.
+
+Phone
+1. What does a value in this column represent? What values might you see here?
+Phone number of the shipper, like 555-0100.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for analysis.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+
+Suppliers
+---------
+SupplierID
+1. What does a value in this column represent? What values might you see here?
+ID of a supplier, like 1.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect suppliers to products.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count distinct suppliers.
+
+CompanyName
+1. What does a value in this column represent? What values might you see here?
+Name of a supplier company, like Exotic Liquids.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify the supplier.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count products by supplier.
+
+ContactName
+1. What does a value in this column represent? What values might you see here?
+Name of the supplier contact, like a person's name.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, useful for identifying the contact.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier Contact.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count suppliers by contact.
+
+ContactTitle
+1. What does a value in this column represent? What values might you see here?
+Job title of the supplier contact, like Sales Manager.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, can group suppliers by contact role.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier Contact Title.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count suppliers by contact title.
+
+Address
+1. What does a value in this column represent? What values might you see here?
+Supplier's street address, like 12 Main St.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, exact address is not needed.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+City
+1. What does a value in this column represent? What values might you see here?
+City of the supplier, like London.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps compare supplier locations.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier City.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count suppliers by city.
+
+Region
+1. What does a value in this column represent? What values might you see here?
+State or province of the supplier, like CA or blank.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps group suppliers by region.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier Region.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count suppliers by region.
+
+PostalCode
+1. What does a value in this column represent? What values might you see here?
+Postal code of the supplier, like SW1A 1AA.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps group supplier locations.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier Postal Code.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count suppliers by postal code.
+
+Country
+1. What does a value in this column represent? What values might you see here?
+Country of the supplier, like UK.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps compare suppliers across countries.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Supplier Country.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count suppliers by country.
+
+Phone
+1. What does a value in this column represent? What values might you see here?
+Phone number of the supplier, like 555-0100.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for the report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+Fax
+1. What does a value in this column represent? What values might you see here?
+Fax number of the supplier, like 555-0101 or blank.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for the report.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+HomePage
+1. What does a value in this column represent? What values might you see here?
+Website of the supplier, like example.com.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+No, not needed for this analysis.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+None.
+
+
+Territories
+-----------
+TerritoryID
+1. What does a value in this column represent? What values might you see here?
+Code of a sales territory, like 01581.
+2. Is this column a part of the primary key to this table?
+Yes.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect territories to employee assignments.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Text (ID).
+8. Can you think of any calculations where this column data might be used?
+Count distinct territories.
+
+TerritoryDescription
+1. What does a value in this column represent? What values might you see here?
+Name of the territory, like Westboro.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+No.
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, helps identify the territory in reports.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+No, it could be clearer.
+6. If not, what might be a more appropriate name?
+Territory.
+7. What might be the data type and format for this column in a Power BI Model?
+Text.
+8. Can you think of any calculations where this column data might be used?
+Count employees assigned to each territory.
+
+RegionID
+1. What does a value in this column represent? What values might you see here?
+ID of the sales region, like 1.
+2. Is this column a part of the primary key to this table?
+No.
+3. Is this column a part of a foreign key that points to a record in another table?
+Yes, it references Region.RegionID (need to confirm in Workbench).
+4. Would this column be valuable to bring into our Power BI Model? Yes, or no? Why?
+Yes, needed to connect territories to regions.
+5. Do you believe this column is appropriately named for Data Analysis purposes?
+Yes, the name is clear.
+6. If not, what might be a more appropriate name?
+No change needed.
+7. What might be the data type and format for this column in a Power BI Model?
+Whole number (do not summarize).
+8. Can you think of any calculations where this column data might be used?
+Count territories by region.
+

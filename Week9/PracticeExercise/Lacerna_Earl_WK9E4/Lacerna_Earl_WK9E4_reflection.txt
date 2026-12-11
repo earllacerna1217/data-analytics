@@ -1,0 +1,85 @@
+Week 9 Exercise 4 - Bean & Brew DAX
+Earl Lacerna
+
+TASK 1.1 - Excel formulas to DAX
+
+Excel formula                  DAX
+=SUM(F2:F320)                  SUM('Order Detail'[Amount])
+=AVERAGE(G2:G110)              AVERAGE(Orders[Rating])
+=MAX(B2:B110)                  MAX(Orders[OrderDate])
+=COUNTA(A2:A110)               COUNTA(Orders[OrderID])
+=F2*0.07                      'Order Detail'[Amount] * 0.07 (column)
+
+What happens if a new order line is added in row 321?
+The SUM formula wouldn't include the new row, and we would have to drag the tax formula down again. The same issue applies to the other Excel formulas because they have a fixed range. With DAX, it references the entire column, so new rows will automatically be included once we refresh the data.
+
+TASK 1.2 - Store it or calculate it?
+
+Calculation -                             Answer:      Kind
+7% tax on each order line -              Column:       N/A
+Total sales by store or month -          Measure:      Summary
+Average order value by customer group -  Measure:      Summary
+Percentage of an order per line -        Measure:      Percentage
+Line amount after discount -             Column:       N/A
+Sales above or below goal -              Measure:      KPI
+Sales this month vs. last month -        Measure:      Trend
+
+TASK 1.3 - DAX or Power Query?
+
+1. To keep PO Number out of the model, the tool used is Power Query because it removes unused data before loading it into the model.
+
+2. To rename Order Detail, we can use either Power Query or DAX because both allow us to rename tables in their respective environments.
+
+3. To calculate the average order value based on a slicer, we use DAX because measures can respond to filters.
+
+4. To reuse import and cleaning steps, we use Power Query because the applied steps can be reused.
+
+5. To calculate the 7% tax for each order line, we can use either Power Query or DAX because both can create calculated columns.
+
+6. To calculate values across related tables, we use DAX because it can utilize the relationships between tables.
+
+7. To let SQL Server filter the data, we use Power Query because it can use query folding, which allows SQL Server to handle the filtering before loading the data.
+
+Which three product families use DAX?
+Power Pivot for Excel, Microsoft Power BI, and SQL Server Analysis Services in Tabular mode. We are using Power BI Desktop.
+
+PREDICT, THEN RUN
+These are explanations and reconstructed predictions for review, not a record of predictions written before running the tasks.
+
+Task 2.3 - Syntax errors
+A. SUM(Order Detail[Amount]): Missing single quotes around a table name with a space.
+B. SUM('Order Detail'[Amont]): Amount is misspelled, so DAX cannot find the column.
+C. SUM(F2:F320): DAX does not use Excel cell coordinates.
+D. SUM('Order Detail'[Amount]: Missing the closing parenthesis.
+E. SUM('Order Detail'[Amount]): Correct syntax.
+
+Task 3.1 - Orders and average order value
+COUNTROWS(Orders) counts 109 orders, while COUNTROWS('Order Detail') counts 319 order lines. They are different because one order can have multiple lines. The total average order value is $28,352 divided by 109, or $260.11, not an average of the three store averages.
+
+Task 3.2 - Hard-coded goals
+I was expecting the total row to subtract one monthly goal from total sales because the monthly goal is fixed at $10,000. That gives $18,352, but the actual quarterly goal is $30,000 and so sales are $1,648 below it.
+
+Task 3.3 - Aggregations and blanks
+COUNT and COUNTA ignore blanks. COUNTROWS counts every row, even if a rating is missing. AVERAGE ignores blank ratings, while dividing the sum of ratings by all orders treats missing ratings like zero for this calculation. MIN and MAX find the earliest and latest dates or the smallest and largest amounts, ignoring blanks in these columns.
+
+Task 4.1 - Tax (not performed; predicted result only)
+The multiplication should work as a calculated column because there is one amount per row. As a measure, it should fail because there are multiple amounts and DAX needs a single value. SUM can aggregate the tax column into one total.
+
+REFLECTION QUESTIONS
+
+1. Why is the Excel formula =SUM(F2:F320) worse than Sales Total? Give two reasons.
+Excel uses a fixed range, so new rows outside that range can be missed. DAX uses table and column names and can also calculate sales by store or customer group without having to rewrite the formula.
+
+2. Why was the Total row's Avg Order Value not the average of the three stores? Which is right, and why could this number never be stored in a column?
+The total is $260.11 because DAX divides total sales by the total number of orders. That is the correct overall average because the stores have different numbers of orders. It should be a measure because the value changes depending on the filters or groups being viewed.
+
+3. Why did the multiplication work as a column but fail as a measure? Use the words row and single value.
+Based on the workbook, a calculated column works because it calculates the amount for each row. A measure needs to return a single value, so it cannot use multiple amounts without an aggregation like SUM. I did not run this task.
+
+4. Which average rating would you report to the owners, 3.85 or 2.50? Why?
+I would report 3.85 because it only includes orders that actually received a rating. The 2.50 average counts missing ratings like zero, which makes customer satisfaction look worse than it is.
+
+5. Give one job for Power Query and one for DAX for this catering data. Why?
+I would use Power Query to remove unused columns before loading the data into the model. I would use DAX to calculate the average order value because it needs to change when the user filters by store or customer group.
+
+Completion note: Tasks 4.1 and 4.2 were skipped. Task 5.1 is optional and was also skipped. The tax and discount calculations have not been verified in the report.
